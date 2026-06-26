@@ -11,6 +11,7 @@ import Footer from './components/layout/Footer';
 import PageTransition from './components/layout/PageTransition';
 
 import ParticleBackground from './components/effects/ParticleBackground';
+import usePreventInspect from './hooks/usePreventInspect';
 import ChatbotWidget from './components/chatbot/ChatbotWidget';
 import HomePage from './pages/HomePage';
 import ServicesPage from './components/services/ServicesPage';
@@ -27,6 +28,7 @@ export default function App() {
   const [scrolled, setScrolled] = useState(false);
   const [loading, setLoading] = useState(true);
   const lenisRef = useRef<Lenis | null>(null);
+  usePreventInspect();
 
   useEffect(() => {
     let rafId: number;

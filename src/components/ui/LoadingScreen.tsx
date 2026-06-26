@@ -27,7 +27,7 @@ export default function LoadingScreen({ onFinish }: LoadingScreenProps) {
           <motion.div
             animate={{ opacity: [0.3, 1, 0.3], scale: [0.95, 1, 0.95] }}
             transition={{ duration: 1.2, repeat: Infinity, ease: 'easeInOut' }}
-            className="text-4xl font-black text-white tracking-tight"
+            className="text-5xl font-black text-white tracking-tight"
           >
             A
           </motion.div>
